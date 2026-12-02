@@ -19,6 +19,8 @@ h1 { font-size: 32px; line-height: 1.2; margin: 6px 0 4px; }
 .date { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
 h2 { font-size: 19px; margin: 32px 0 8px; padding-top: 20px; border-top: 1px solid var(--rule); }
 p { margin: 0 0 12px; }
+ol { margin: 0 0 12px; padding-left: 26px; }
+li { margin: 0 0 6px; }
 a { color: var(--accent); overflow-wrap: anywhere; }
 footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
 </style>
@@ -28,10 +30,10 @@ footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
 <nav><span>English</span> <a href="tr/" hreflang="tr">Türkçe</a> <a href="es/" hreflang="es">Español</a> <a href="pt/" hreflang="pt-BR">Português (BR)</a> <a href="de/" hreflang="de">Deutsch</a> <a href="fr/" hreflang="fr">Français</a></nav>
 <p class="game">Whose Bag?</p>
 <h1>Privacy Policy</h1>
-<p class="date">Last updated: 10 November 2026</p>
+<p class="date">Last updated: 2 December 2026</p>
 <p>This policy explains what information the game Whose Bag? (“the game”) uses, why, and the choices you have. The game is made by Barış Kantar, an independent developer (“I”, “me”).</p>
 <h2>What the game keeps on your device</h2>
-<p>Your progress, coins, settings (sound, language) and whether you have bought “Remove ads” are saved only on your device. They are not sent to me. The game has no accounts and never asks for your name, email address or other contact details.</p>
+<p>Your progress, coins, settings (sound, language) and whether you have bought “Remove ads” are saved on your device. The game has no sign-in and never asks for your name, email address or other contact details. What the game sends to its own server is listed below, under “The game server and your player account”.</p>
 <h2>Advertising (Google AdMob)</h2>
 <p>The game shows ads through Google AdMob, a service of Google. To show and measure ads and to prevent fraud, Google may collect: your device’s advertising identifier (on iOS, only if you allow tracking), your IP address, device and app information such as model, operating system and language, an approximate location derived from your IP address, and how you interact with ads.</p>
 <p>Where the law requires it (the European Economic Area, the United Kingdom and Switzerland), personalised ads are only shown with your consent. Without it, Google shows non-personalised ads. How Google uses this information is explained at <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> and in <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
@@ -39,6 +41,11 @@ footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
 <p>To see which levels are too hard and how the game is played, the game sends events to Google Analytics for Firebase, a service of Google: when a level starts, is finished or runs out of time, which option you pick when time runs out (extra time, try again, an easier version) and how full the suitcase was. With these events Firebase collects a random identifier for this installation of the game, device and app information such as model, system version, language and app version, an approximate location (country and region) derived from your IP address, and session details such as when and for how long you play.</p>
 <p>Firebase is not used for advertising: the game does not let it read your advertising identifier or use this data for ads. I see the statistics only as totals and charts, never with your name or contact details. They are kept for 14 months. See <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
 <p>The game also downloads some of its settings, such as prices in coins and how often ads appear, from Firebase Remote Config, another Google service; for this it sends the same installation identifier and app details.</p>
+<h2>The game server and your player account</h2>
+<p>When you first open the game with an internet connection, it quietly creates a player account on my own game server (hosted by Railway). There is no sign-in, and I never ask for your name, email address or phone number. The server stores:</p>
+<ol><li>A random player ID created for the game, and a secret key the app uses to identify itself (the key is stored only as a one-way hash).</li><li>Your username (a random one at first; you can change it in Settings), and any username reports you send or receive.</li><li>Your platform (iOS or Android), the app version, the game’s language, the level you were on when the account was created, and the days on which the app contacted the server.</li><li>Your league points, your weekly results and the coin rewards owed to you.</li><li>Records of your in-app purchases: the product, the store’s transaction ID, the store’s receipt and the amount paid.</li><li>If you allow notifications: your device’s push notification address, the game’s language and your time-zone offset (so that notifications arrive in your language and at a reasonable hour).</li></ol>
+<p>I use this data to run the game’s features (usernames, the weekly league, rewards, checking purchases) and to count active players and sales. It is not sold, not shared with advertisers and not used for tracking. No advertising identifier is stored on the server. Your IP address is used only briefly to limit abuse and is not stored with your data; the hosting provider’s own request logs may keep it for a limited time. The data is kept for as long as your account exists.</p>
+<p><strong>Deleting your data:</strong> In the game, open Settings → “Delete my data”. Your account is deleted from the server at once, together with your username, league points, results and rewards. Purchase records are kept for accounting and tax obligations, but without any link to you. Your progress and coins on your phone are not affected; the next time you open the game, a new account with a new random ID is created. If you cannot use that option, write to <a href="mailto:bariskantar@gmail.com">bariskantar@gmail.com</a> with your username in the game and I will delete the account.</p>
 <h2>Your choices</h2>
 <p>If you are in the EEA, the UK or Switzerland, the game asks for your consent the first time it starts. You can change your answer at any time in the game: Settings → Ad privacy choices.</p>
 <p>On iPhone and iPad, iOS asks whether the game may track you. You can change this at any time in the device’s Settings → Privacy &amp; Security → Tracking. You can also reset your advertising identifier in your device settings.</p>
@@ -48,7 +55,7 @@ footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
 <h2>Children</h2>
 <p>The game is not directed at children under 13, and I do not knowingly collect personal information from them.</p>
 <h2>Keeping and deleting data</h2>
-<p>Deleting the game deletes everything it saved on your device. Information collected by Google is kept and deleted under Google’s own policy; game statistics are deleted after 14 months.</p>
+<p>Deleting the game deletes everything it saved on your device. Information collected by Google is kept and deleted under Google’s own policy; game statistics are deleted after 14 months. Deleting the game does not delete your account on the game server; see “Deleting your data” above.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be posted on this page with a new date.</p>
 <h2>Contact</h2>

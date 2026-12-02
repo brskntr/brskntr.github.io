@@ -19,6 +19,8 @@ h1 { font-size: 32px; line-height: 1.2; margin: 6px 0 4px; }
 .date { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
 h2 { font-size: 19px; margin: 32px 0 8px; padding-top: 20px; border-top: 1px solid var(--rule); }
 p { margin: 0 0 12px; }
+ol { margin: 0 0 12px; padding-left: 26px; }
+li { margin: 0 0 6px; }
 a { color: var(--accent); overflow-wrap: anywhere; }
 footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
 </style>
@@ -28,10 +30,10 @@ footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
 <nav><a href="../" hreflang="en">English</a> <a href="../tr/" hreflang="tr">Türkçe</a> <a href="../es/" hreflang="es">Español</a> <a href="../pt/" hreflang="pt-BR">Português (BR)</a> <span>Deutsch</span> <a href="../fr/" hreflang="fr">Français</a></nav>
 <p class="game">Whose Bag?</p>
 <h1>Datenschutzerklärung</h1>
-<p class="date">Zuletzt aktualisiert: 10. November 2026</p>
+<p class="date">Zuletzt aktualisiert: 2. Dezember 2026</p>
 <p>Diese Erklärung beschreibt, welche Informationen das Spiel Whose Bag? („das Spiel“) verwendet, wozu und welche Wahlmöglichkeiten du hast. Das Spiel stammt von Barış Kantar, einem unabhängigen Entwickler („ich“).</p>
 <h2>Was das Spiel auf deinem Gerät speichert</h2>
-<p>Dein Fortschritt, deine Münzen, deine Einstellungen (Ton, Sprache) und ob du „Werbung entfernen“ gekauft hast, werden nur auf deinem Gerät gespeichert und nicht an mich gesendet. Das Spiel hat keine Konten und fragt nie nach deinem Namen, deiner E-Mail-Adresse oder anderen Kontaktdaten.</p>
+<p>Dein Fortschritt, deine Münzen, deine Einstellungen (Ton, Sprache) und ob du „Werbung entfernen“ gekauft hast, werden auf deinem Gerät gespeichert. Das Spiel hat keine Anmeldung und fragt nie nach deinem Namen, deiner E-Mail-Adresse oder anderen Kontaktdaten. Was das Spiel an seinen eigenen Server sendet, steht weiter unten unter „Der Spielserver und dein Spielerkonto“.</p>
 <h2>Werbung (Google AdMob)</h2>
 <p>Das Spiel zeigt Werbung über Google AdMob, einen Dienst von Google. Um Werbung anzuzeigen, zu messen und Betrug zu verhindern, kann Google Folgendes erheben: die Werbe-ID deines Geräts (unter iOS nur, wenn du Tracking erlaubst), deine IP-Adresse, Geräte- und App-Informationen wie Modell, Betriebssystem und Sprache, einen aus der IP-Adresse abgeleiteten ungefähren Standort sowie deine Interaktionen mit Werbung.</p>
 <p>Wo das Gesetz es verlangt (Europäischer Wirtschaftsraum, Vereinigtes Königreich und Schweiz), wird personalisierte Werbung nur mit deiner Einwilligung gezeigt; ohne sie zeigt Google nicht personalisierte Werbung. Wie Google diese Informationen nutzt, steht unter <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> und in der <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
@@ -39,6 +41,11 @@ footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
 <p>Um zu sehen, welche Level zu schwer sind und wie das Spiel gespielt wird, sendet das Spiel Ereignisse an Google Analytics for Firebase, einen Dienst von Google: wenn ein Level beginnt, geschafft wird oder die Zeit abläuft, welche Option du wählst, wenn die Zeit abläuft (Extrazeit, nochmal, eine leichtere Version), und wie voll der Koffer war. Mit diesen Ereignissen erhebt Firebase eine zufällige Kennung dieser Installation des Spiels, Geräte- und App-Informationen wie Modell, Systemversion, Sprache und App-Version, einen aus deiner IP-Adresse abgeleiteten ungefähren Standort (Land und Region) sowie Sitzungsdaten, etwa wann und wie lange du spielst.</p>
 <p>Firebase wird nicht für Werbung genutzt: Das Spiel erlaubt ihm weder, deine Werbe-ID zu lesen, noch diese Daten für Werbung zu verwenden. Ich sehe die Statistiken nur als Summen und Diagramme, nie mit deinem Namen oder deinen Kontaktdaten. Sie werden 14 Monate gespeichert. Siehe <a href="https://policies.google.com/privacy">Datenschutzerklärung von Google</a>.</p>
 <p>Außerdem lädt das Spiel einige Einstellungen, etwa Münzpreise und wie oft Werbung erscheint, von Firebase Remote Config, einem weiteren Dienst von Google; dafür sendet es dieselbe Installationskennung und App-Angaben.</p>
+<h2>Der Spielserver und dein Spielerkonto</h2>
+<p>Wenn du das Spiel zum ersten Mal mit Internetverbindung öffnest, legt es unauffällig ein Spielerkonto auf meinem eigenen Spielserver an (gehostet bei Railway). Du musst dich nicht anmelden, und ich frage nie nach deinem Namen, deiner E-Mail-Adresse oder deiner Telefonnummer. Auf dem Server werden gespeichert:</p>
+<ol><li>Eine zufällige, für das Spiel erzeugte Spieler-ID und ein geheimer Schlüssel, mit dem sich die App ausweist (der Schlüssel wird nur als nicht umkehrbarer Hash gespeichert).</li><li>Dein Benutzername (zuerst ein zufälliger; du kannst ihn in den Einstellungen ändern) sowie Meldungen zu Benutzernamen, die du sendest oder die dich betreffen.</li><li>Deine Plattform (iOS oder Android), die App-Version, die Sprache des Spiels, das Level, auf dem du warst, als das Konto angelegt wurde, und die Tage, an denen die App den Server kontaktiert hat.</li><li>Deine Ligapunkte, deine Wochenergebnisse und die Münzbelohnungen, die dir zustehen.</li><li>Aufzeichnungen deiner In-App-Käufe: das Produkt, die Transaktionsnummer des Stores, der Kaufbeleg des Stores und der bezahlte Betrag.</li><li>Wenn du Benachrichtigungen erlaubst: die Push-Adresse deines Geräts, die Sprache des Spiels und die Abweichung deiner Zeitzone (damit Benachrichtigungen in deiner Sprache und zu einer passenden Uhrzeit ankommen).</li></ol>
+<p>Ich nutze diese Daten, um die Funktionen des Spiels bereitzustellen (Benutzernamen, die Wochenliga, Belohnungen, die Prüfung von Käufen) und um aktive Spieler und Verkäufe zu zählen. Sie werden nicht verkauft, nicht an Werbetreibende weitergegeben und nicht zum Tracking verwendet. Auf dem Server wird keine Werbe-ID gespeichert. Deine IP-Adresse wird nur kurz verwendet, um Missbrauch zu begrenzen, und nicht mit deinen Daten gespeichert; in den Anfrageprotokollen des Hosting-Anbieters kann sie für begrenzte Zeit verbleiben. Die Daten werden aufbewahrt, solange dein Konto besteht.</p>
+<p><strong>Deine Daten löschen:</strong> Öffne im Spiel Einstellungen → „Meine Daten löschen“. Dein Konto wird sofort vom Server gelöscht, zusammen mit deinem Benutzernamen, deinen Ligapunkten, Ergebnissen und Belohnungen. Kaufaufzeichnungen werden aus buchhalterischen und steuerlichen Gründen aufbewahrt, jedoch ohne jede Verbindung zu dir. Dein Fortschritt und deine Münzen auf dem Telefon bleiben erhalten; wenn du das Spiel das nächste Mal öffnest, wird ein neues Konto mit einer neuen zufälligen ID angelegt. Wenn du diese Option nicht nutzen kannst, schreib mit deinem Benutzernamen im Spiel an <a href="mailto:bariskantar@gmail.com">bariskantar@gmail.com</a>, und ich lösche das Konto.</p>
 <h2>Deine Wahlmöglichkeiten</h2>
 <p>Wenn du dich im EWR, im Vereinigten Königreich oder in der Schweiz befindest, fragt das Spiel beim ersten Start nach deiner Einwilligung. Du kannst deine Antwort jederzeit im Spiel ändern: Einstellungen → Werbe-Datenschutzoptionen.</p>
 <p>Auf iPhone und iPad fragt iOS, ob das Spiel dich tracken darf. Das kannst du jederzeit in den Geräteeinstellungen unter Datenschutz &amp; Sicherheit → Tracking ändern. Deine Werbe-ID kannst du ebenfalls in den Geräteeinstellungen zurücksetzen.</p>
@@ -48,7 +55,7 @@ footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
 <h2>Kinder</h2>
 <p>Das Spiel richtet sich nicht an Kinder unter 13 Jahren, und ich erhebe nicht wissentlich personenbezogene Daten von ihnen.</p>
 <h2>Speicherung und Löschung</h2>
-<p>Wenn du das Spiel löschst, wird alles gelöscht, was es auf deinem Gerät gespeichert hat. Von Google erhobene Informationen werden nach Googles eigener Richtlinie gespeichert und gelöscht; Spielstatistiken werden nach 14 Monaten gelöscht.</p>
+<p>Wenn du das Spiel löschst, wird alles gelöscht, was es auf deinem Gerät gespeichert hat. Von Google erhobene Informationen werden nach Googles eigener Richtlinie gespeichert und gelöscht; Spielstatistiken werden nach 14 Monaten gelöscht. Das Löschen des Spiels löscht nicht dein Konto auf dem Spielserver; siehe oben „Deine Daten löschen“.</p>
 <h2>Änderungen</h2>
 <p>Wenn sich diese Erklärung ändert, wird die neue Fassung mit neuem Datum auf dieser Seite veröffentlicht.</p>
 <h2>Kontakt</h2>

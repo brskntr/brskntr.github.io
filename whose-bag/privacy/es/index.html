@@ -19,6 +19,8 @@ h1 { font-size: 32px; line-height: 1.2; margin: 6px 0 4px; }
 .date { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
 h2 { font-size: 19px; margin: 32px 0 8px; padding-top: 20px; border-top: 1px solid var(--rule); }
 p { margin: 0 0 12px; }
+ol { margin: 0 0 12px; padding-left: 26px; }
+li { margin: 0 0 6px; }
 a { color: var(--accent); overflow-wrap: anywhere; }
 footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
 </style>
@@ -28,10 +30,10 @@ footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
 <nav><a href="../" hreflang="en">English</a> <a href="../tr/" hreflang="tr">Türkçe</a> <span>Español</span> <a href="../pt/" hreflang="pt-BR">Português (BR)</a> <a href="../de/" hreflang="de">Deutsch</a> <a href="../fr/" hreflang="fr">Français</a></nav>
 <p class="game">Whose Bag?</p>
 <h1>Política de privacidad</h1>
-<p class="date">Última actualización: 10 de noviembre de 2026</p>
+<p class="date">Última actualización: 2 de diciembre de 2026</p>
 <p>Esta política explica qué información usa el juego Whose Bag? (“el juego”), para qué y qué opciones tienes. El juego lo hace Barış Kantar, un desarrollador independiente (“yo”).</p>
 <h2>Lo que el juego guarda en tu dispositivo</h2>
-<p>Tu progreso, tus monedas, tus ajustes (sonido, idioma) y si compraste “Quitar anuncios” se guardan solo en tu dispositivo y no se me envían. El juego no tiene cuentas y nunca te pide tu nombre, correo electrónico ni otros datos de contacto.</p>
+<p>Tu progreso, tus monedas, tus ajustes (sonido, idioma) y si compraste “Quitar anuncios” se guardan en tu dispositivo. El juego no tiene inicio de sesión y nunca te pide tu nombre, correo electrónico ni otros datos de contacto. Lo que el juego envía a su propio servidor se detalla más abajo, en “El servidor del juego y tu cuenta de jugador”.</p>
 <h2>Publicidad (Google AdMob)</h2>
 <p>El juego muestra anuncios a través de Google AdMob, un servicio de Google. Para mostrar y medir anuncios y prevenir fraudes, Google puede recopilar: el identificador de publicidad de tu dispositivo (en iOS, solo si permites el rastreo), tu dirección IP, información del dispositivo y de la app como modelo, sistema operativo e idioma, una ubicación aproximada obtenida de tu IP y cómo interactúas con los anuncios.</p>
 <p>Donde la ley lo exige (Espacio Económico Europeo, Reino Unido y Suiza), los anuncios personalizados solo se muestran con tu consentimiento; sin él, Google muestra anuncios no personalizados. Cómo usa Google esta información se explica en <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> y en la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
@@ -39,6 +41,11 @@ footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
 <p>Para ver qué niveles son demasiado difíciles y cómo se juega, el juego envía eventos a Google Analytics for Firebase, un servicio de Google: cuando un nivel empieza, se completa o se acaba el tiempo, qué opción eliges cuando se acaba el tiempo (tiempo extra, reintentar, una versión más fácil) y cuánto se llenó la maleta. Con estos eventos, Firebase recopila un identificador aleatorio de esta instalación del juego, información del dispositivo y de la app como modelo, versión del sistema, idioma y versión de la app, una ubicación aproximada (país y región) obtenida de tu IP y datos de sesión como cuándo y cuánto tiempo juegas.</p>
 <p>Firebase no se usa para publicidad: el juego no le permite leer tu identificador de publicidad ni usar estos datos para anuncios. Solo veo las estadísticas como totales y gráficos, nunca con tu nombre ni tus datos de contacto. Se conservan 14 meses. Consulta la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
 <p>El juego también descarga algunos de sus ajustes, como los precios en monedas y la frecuencia de los anuncios, de Firebase Remote Config, otro servicio de Google; para ello envía el mismo identificador de instalación y los datos de la app.</p>
+<h2>El servidor del juego y tu cuenta de jugador</h2>
+<p>La primera vez que abres el juego con conexión a internet, este crea en silencio una cuenta de jugador en mi propio servidor del juego (alojado por Railway). No hace falta iniciar sesión y nunca te pido tu nombre, tu correo electrónico ni tu número de teléfono. El servidor guarda:</p>
+<ol><li>Un identificador de jugador aleatorio creado para el juego y una clave secreta con la que la app se identifica (la clave solo se guarda como un hash irreversible).</li><li>Tu nombre de usuario (al principio uno aleatorio; puedes cambiarlo en Ajustes) y las denuncias de nombres de usuario que envíes o recibas.</li><li>Tu plataforma (iOS o Android), la versión de la app, el idioma del juego, el nivel en el que estabas cuando se creó la cuenta y los días en que la app se conectó al servidor.</li><li>Tus puntos de liga, tus resultados semanales y las recompensas en monedas que te correspondan.</li><li>El registro de tus compras dentro de la app: el producto, el número de transacción de la tienda, el recibo de la tienda y el importe pagado.</li><li>Si permites las notificaciones: la dirección de notificaciones de tu dispositivo, el idioma del juego y la diferencia de tu zona horaria (para que las notificaciones lleguen en tu idioma y a una hora razonable).</li></ol>
+<p>Uso estos datos para que funcionen las funciones del juego (nombres de usuario, la liga semanal, recompensas, la comprobación de compras) y para contar jugadores activos y ventas. No se venden, no se comparten con anunciantes y no se usan para rastrearte. En el servidor no se guarda ningún identificador publicitario. Tu dirección IP solo se usa brevemente para limitar abusos y no se guarda con tus datos; los registros de peticiones del proveedor de alojamiento pueden conservarla durante un tiempo limitado. Los datos se conservan mientras exista tu cuenta.</p>
+<p><strong>Borrar tus datos:</strong> En el juego, abre Ajustes → “Borrar mis datos”. Tu cuenta se borra del servidor al instante, junto con tu nombre de usuario, tus puntos de liga, tus resultados y tus recompensas. Los registros de compras se conservan por obligaciones contables y fiscales, pero sin ningún vínculo contigo. Tu progreso y tus monedas en el teléfono no se ven afectados; la próxima vez que abras el juego se creará una cuenta nueva con un nuevo identificador aleatorio. Si no puedes usar esa opción, escribe a <a href="mailto:bariskantar@gmail.com">bariskantar@gmail.com</a> con tu nombre de usuario en el juego y borraré la cuenta.</p>
 <h2>Tus opciones</h2>
 <p>Si estás en el EEE, el Reino Unido o Suiza, el juego te pide tu consentimiento la primera vez que se abre. Puedes cambiar tu respuesta cuando quieras en el juego: Ajustes → Opciones de privacidad de anuncios.</p>
 <p>En iPhone y iPad, iOS te pregunta si el juego puede rastrearte. Puedes cambiarlo cuando quieras en Ajustes del dispositivo → Privacidad y seguridad → Rastreo. También puedes restablecer tu identificador de publicidad en los ajustes del dispositivo.</p>
@@ -48,7 +55,7 @@ footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
 <h2>Menores</h2>
 <p>El juego no está dirigido a menores de 13 años y no recopilo a sabiendas información personal de ellos.</p>
 <h2>Conservación y eliminación de datos</h2>
-<p>Al borrar el juego se borra todo lo que guardó en tu dispositivo. La información que recopila Google se conserva y elimina según la política de Google; las estadísticas del juego se borran a los 14 meses.</p>
+<p>Al borrar el juego se borra todo lo que guardó en tu dispositivo. La información que recopila Google se conserva y elimina según la política de Google; las estadísticas del juego se borran a los 14 meses. Borrar el juego no borra tu cuenta en el servidor del juego; consulta “Borrar tus datos” más arriba.</p>
 <h2>Cambios</h2>
 <p>Si esta política cambia, la nueva versión se publicará en esta página con una nueva fecha.</p>
 <h2>Contacto</h2>
